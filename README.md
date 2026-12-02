@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Montserrat&amp;weight=600&amp;size=28&amp;duration=3500&amp;pause=1200&amp;color=64748B&amp;center=true&amp;vCenter=true&amp;width=750&amp;height=60&amp;lines=Arianna+De+Risi;Computer+Engineering+%7C+Cybersecurity" alt="Arianna De Risi - Computer Engineering and Cybersecurity" />
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&amp;weight=600&amp;size=28&amp;duration=3500&amp;pause=1200&amp;color=5B9BD5&amp;center=true&amp;vCenter=true&amp;width=750&amp;height=60&amp;lines=Arianna+De+Risi;Computer+Engineering+%7C+Cybersecurity" alt="Arianna De Risi - Computer Engineering and Cybersecurity" />
 
 **MSc in Computer Engineering | Cybersecurity**
 
@@ -17,7 +17,9 @@ University of Salerno · Italy
 
 I hold a Master's degree in Computer Engineering, with a specialization in Cybersecurity, and a Bachelor's degree in Computer Engineering from the University of Salerno.
 
-My academic background combines cybersecurity, software engineering, computer networks, and systems engineering, with a particular interest in offensive and defensive security, artificial intelligence, and the intersection between AI and cybersecurity.
+My academic background combines cybersecurity, software engineering, computer networks, and systems engineering, with a particular interest in offensive and defensive security.
+
+I am also interested in artificial intelligence and machine learning, particularly in exploring their applications in cybersecurity and the security of AI systems.
 
 I am currently building my technical portfolio and seeking junior engineering opportunities in Italy and internationally, with full willingness to relocate.
 
