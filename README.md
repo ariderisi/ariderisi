@@ -17,7 +17,7 @@ University of Salerno · Italy
 
 I hold a Master's degree in Computer Engineering, with a specialization in Cybersecurity, and a Bachelor's degree in Computer Engineering from the University of Salerno.
 
-My academic background combines cybersecurity, software engineering, computer networks, and systems engineering, with a particular interest in offensive and defensive security.
+My academic background combines cybersecurity, software engineering, computer networks, and systems engineering, with a particular interest in offensive and defensive security, artificial intelligence, and the intersection between AI and cybersecurity.
 
 I am currently building my technical portfolio and seeking junior engineering opportunities in Italy and internationally, with full willingness to relocate.
 
@@ -29,6 +29,8 @@ I am currently building my technical portfolio and seeking junior engineering op
 - Cloud Security & DevSecOps
 - Incident Response & Threat Detection
 - Virtualization & Infrastructure Security
+- Artificial Intelligence & Machine Learning
+- AI Security & AI Applications in Cybersecurity
 
 ## Technical Skills
 
