@@ -1,70 +1,111 @@
+
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0-FF1493,100-39FF14&height=220&section=header&text=Ari&fontSize=60&animation=twinkling&fontColor=ffffff&width=100%" width="100%" alt="Header" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&amp;weight=600&amp;size=28&amp;duration=3500&amp;pause=1200&amp;color=64748B&amp;center=true&amp;vCenter=true&amp;width=750&amp;height=60&amp;lines=Arianna+De+Risi;Computer+Engineering+%7C+Cybersecurity" alt="Arianna De Risi - Computer Engineering and Cybersecurity" />
+
+**MSc in Computer Engineering | Cybersecurity**
+
+University of Salerno · Italy
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Arianna%20De%20Risi-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arianna-de-risi/)
+
 </div>
 
+---
+
+## About Me
+
+I hold a Master's degree in Computer Engineering, with a specialization in Cybersecurity, and a Bachelor's degree in Computer Engineering from the University of Salerno.
+
+My academic background combines cybersecurity, software engineering, computer networks, and systems engineering, with a particular interest in offensive and defensive security.
+
+I am currently building my technical portfolio and seeking junior engineering opportunities in Italy and internationally, with full willingness to relocate.
+
+## Technical Interests
+
+- Penetration Testing & Ethical Hacking
+- Endpoint Security & Detection Engineering
+- System & Network Security
+- Cloud Security & DevSecOps
+- Incident Response & Threat Detection
+- Virtualization & Infrastructure Security
+
+## Technical Skills
+
+### Programming & Scripting
+
+![Python](https://img.shields.io/badge/Python-20232A?style=flat-square&logo=python&logoColor=3776AB)
+![C](https://img.shields.io/badge/C-20232A?style=flat-square&logo=c&logoColor=A8B9CC)
+![C++](https://img.shields.io/badge/C++-20232A?style=flat-square&logo=cplusplus&logoColor=00599C)
+![Bash](https://img.shields.io/badge/Bash-20232A?style=flat-square&logo=gnubash&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-20232A?style=flat-square&logo=powershell&logoColor=5391FE)
+![MATLAB](https://img.shields.io/badge/MATLAB-20232A?style=flat-square)
+
+### Systems & Infrastructure
+
+![Linux](https://img.shields.io/badge/Linux-20232A?style=flat-square&logo=linux&logoColor=FCC624)
+![Windows](https://img.shields.io/badge/Windows-20232A?style=flat-square)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-20232A?style=flat-square&logo=ubuntu&logoColor=E95420)
+![VMware](https://img.shields.io/badge/VMware-20232A?style=flat-square&logo=vmware&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-20232A?style=flat-square&logo=kubernetes&logoColor=326CE5)
+
+### Cybersecurity & Cloud
+
+![Wazuh](https://img.shields.io/badge/Wazuh-20232A?style=flat-square)
+![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-20232A?style=flat-square)
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-20232A?style=flat-square)
+![Zero Trust](https://img.shields.io/badge/Zero%20Trust-20232A?style=flat-square)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-20232A?style=flat-square)
+
+### Development Tools
+
+![Git](https://img.shields.io/badge/Git-20232A?style=flat-square&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-20232A?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-20232A?style=flat-square)
+
+## Featured Project
+
+### EDRBench — Master's Thesis
+
+An experimental benchmarking framework designed to evaluate Endpoint Detection and Response (EDR) systems against advanced evasion techniques in controlled and isolated environments.
+
+**Research areas:**
+
+- Endpoint detection and response evaluation
+- Memory-based evasion and sleep obfuscation research
+- Automated experimental workflows
+- Security telemetry collection and correlation
+- Detection performance and evaluation metrics
+- Reproducible virtualized testing environments
+
+**Technologies:** Python, PowerShell, C/C++, Windows, Linux, Wazuh, VMware.
+
+*Public repository under preparation.*
+
+## Education
+
+| Degree | University | Graduation |
+| :--- | :--- | :--- |
+| MSc in Computer Engineering — Cybersecurity | University of Salerno | November 2026 |
+| BSc in Computer Engineering | University of Salerno | September 2024 |
+
+## Certifications & Professional Development
+
+- Google AI Professional Certificate
+- Ongoing training in cloud security, security monitoring and defensive cybersecurity
+
+## Languages
+
+- Italian — Native
+- English — C1, Cambridge certified
+- Spanish — A2
+
+## Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arianna-de-risi/)
+
+---
+
 <div align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=39FF14&center=true&vCenter=true&width=700&lines=MSc+Student+%26+Researcher;Penetration+Testing+%26+Ethical+Hacking;Highly+Organized+%26+Determined;Continuous+Learner" alt="Typing SVG" />
-</div>
-
-<br>
-
-<table align="center" style="border: none; background-color: transparent;">
-<tr style="border: none; background-color: transparent;">
-<td valign="top" style="border: none; background-color: transparent;">
-<h3 align="center">🌸 Academic Mission</h3>
-<ul>
-<li><b>Status:</b> MSc Student & Researcher.</li>
-<li><b>Focus:</b> Advanced thesis research & system defense.</li>
-<li><b>Archive:</b> BSc & MSc software engineering projects.</li>
-</ul>
-</td>
-<td valign="top" align="center" style="border: none; background-color: transparent;">
-<h3 align="center">💻 Tech Stack</h3>
-<br>
-<a href="https://skillicons.dev">
-<img src="https://skillicons.dev/icons?i=py,cpp,linux,bash,git,java,c,sqlite&theme=dark&perline=4" alt="Tech Stack" />
-</a>
-</td>
-</tr>
-</table>
-
-<br>
-
-<h3 align="center">🌿 Beyond the Screen</h3>
-
-> 🧠 **Mindset & Interests:** I am a curious and highly organized person, driven by continuous learning. Outside of tech, I focus on personal growth through fitness, studying new languages, and music.<br>
-> 👾 **Current Focus:** I love exploring technology at 360 degrees, with a special magnetism towards Penetration Testing and Ethical Hacking.<br>
-> 🚀 **Next Goal:** After completing my degree, I plan to pursue a 2nd-level Master's to further specialize and expand my technical expertise.
-
-<br>
-
-<h3 align="center">📊 Language Proficiency Matrix</h3>
-
-<table align="center" style="border: none; background-color: transparent;">
-<tr style="border: none; background-color: transparent;">
-<td align="right" style="border: none;"><b>Python</b></td>
-<td style="border: none;"><img src="https://geps.dev/progress/90?color=FF1493" height="18"></td>
-</tr>
-<tr style="border: none; background-color: transparent;">
-<td align="right" style="border: none;"><b>C / C++</b></td>
-<td style="border: none;"><img src="https://geps.dev/progress/80?color=39FF14" height="18"></td>
-</tr>
-<tr style="border: none; background-color: transparent;">
-<td align="right" style="border: none;"><b>Linux / Bash</b></td>
-<td style="border: none;"><img src="https://geps.dev/progress/85?color=FF1493" height="18"></td>
-</tr>
-<tr style="border: none; background-color: transparent;">
-<td align="right" style="border: none;"><b>Java</b></td>
-<td style="border: none;"><img src="https://geps.dev/progress/70?color=39FF14" height="18"></td>
-</tr>
-<tr style="border: none; background-color: transparent;">
-<td align="right" style="border: none;"><b>SQL / DBs</b></td>
-<td style="border: none;"><img src="https://geps.dev/progress/75?color=FF1493" height="18"></td>
-</tr>
-</table>
-
-<br>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0-39FF14,100-FF1493&height=120&section=footer&width=100%" width="100%" alt="Footer" />
+<sub>Computer Engineering · Cybersecurity · Security Research</sub>
 </div>
