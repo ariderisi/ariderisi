@@ -84,7 +84,7 @@ An experimental benchmarking framework designed to evaluate Endpoint Detection a
 
 **Technologies:** Python, PowerShell, C/C++, Windows, Linux, Wazuh, VMware.
 
-*Public repository under preparation.*
+[Explore EDRBench — Master's Thesis Project](https://github.com/ariderisi/EDRBench)
 
 ## Education
 
